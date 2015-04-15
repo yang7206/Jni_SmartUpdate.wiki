@@ -15,7 +15,7 @@ http://docs.oracle.com/javase/7/docs/technotes/guides/jni/spec/jniTOC.html
 Android.mk 文件说明:
 
 
-# Copyright (C) 2009 The Android Open Source Project
+`# Copyright (C) 2009 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -61,7 +61,7 @@ LOCAL_LDLIBS += -L$(SYSROOT)/usr/lib -llog
 LOCAL_CFLAGS +=  
 #构建共享库
  #build so file
-include $(BUILD_SHARED_LIBRARY)  
+include $(BUILD_SHARED_LIBRARY)  `
 
 bsspatch.c中有一个Utils.java中的native方法patchApk方法实现
 java类生成.h文件的方法如下:
@@ -99,7 +99,6 @@ JNIEXPORT jint JNICALL Java_com_yxy_lib_smartupdate_Utils_patchApk(JNIEnv *env,
    (*env)->ReleaseStringUTFChars(env,patch,argv[3]);
    return ret;
 }
-
 
 
 
